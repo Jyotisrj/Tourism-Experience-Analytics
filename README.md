@@ -1,114 +1,276 @@
-# Tourism Experience Analytics
-### Classification, Prediction, and Personalized Recommendation System
+# Tourism Experience Analytics: Classification, Prediction & Recommendation System
 
-## Project Overview
+[![Live App](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?logo=streamlit&logoColor=white)](https://jyotisrj-tourism-experience-analytics-app-2yjfkj.streamlit.app/)
+[![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange)](https://scikit-learn.org/)
+[![Database](https://img.shields.io/badge/Database-SQL%20Server-red?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
 
-Tourism Experience Analytics is a data analytics and machine learning project designed to analyze tourist behavior, predict visitor preferences, estimate attraction ratings, and recommend tourist attractions based on historical visitor data.
+## 🚀 Live Application
 
-The project combines Python, Machine Learning, SQL Server, and Streamlit to provide an interactive tourism analytics solution.
- 
-## Project Objectives
+**Explore the deployed application here:**
 
-- Analyze tourism transactions and visitor behavior.
-- Identify popular tourist attractions and visitor preferences.
-- Predict attraction ratings using Regression.
-- Classify visitor travel modes using Machine Learning.
-- Recommend attractions using Collaborative Filtering.
-- Develop an interactive Streamlit application.
+[Tourism Experience Analytics – Live Streamlit App](https://jyotisrj-tourism-experience-analytics-app-2yjfkj.streamlit.app/)
 
-## Technologies Used
+## 📌 Project Overview
 
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Visualization:** Matplotlib, Seaborn, Streamlit
-- **Machine Learning:** Scikit-learn, Random Forest
-- **Recommendation System:** Cosine Similarity, Collaborative Filtering
-- **Database:** Microsoft SQL Server
-- **Deployment:** Streamlit Community Cloud
-- **Development Tools:** VS Code, Jupyter Notebook, SSMS
+Tourism Experience Analytics is an end-to-end data analytics and machine learning project designed to analyze tourist experiences, predict visitor ratings, classify tourist visit modes, and recommend attractions.
 
-## Dataset Overview
+The project uses historical tourism transaction data to identify travel patterns, understand visitor preferences, and generate data-driven insights.
 
-The project uses tourism transaction data containing:
+It combines Python, Machine Learning, SQL Server, and Streamlit to build an interactive tourism analytics application.
 
-- 52,930 transactions
-- 33,530 unique users
-- 30 tourist attractions
-- Visitor ratings from 1 to 5
-- Visitor modes: Business, Couples, Family, Friends, and Solo
+## 🎯 Project Objectives
 
-## Machine Learning Models
+- Analyze historical tourism transaction data.
+- Understand tourist ratings and attraction preferences.
+- Identify popular attractions and visitor patterns.
+- Predict tourist attraction ratings using regression.
+- Classify tourist visit modes using machine learning.
+- Develop an attraction recommendation system.
+- Perform business analysis using SQL Server.
+- Build and deploy an interactive Streamlit application.
 
-### 1. Regression Model
-Predicts expected attraction ratings using a Random Forest Regressor.
+## 🗂️ Dataset Overview
 
-### 2. Classification Model
-Predicts visitor travel mode using a Random Forest Classifier.
+The project uses multiple tourism-related datasets containing visitor, transaction, attraction, location, and visit-mode information.
 
-### 3. Recommendation System
-Uses item-based collaborative filtering and cosine similarity to recommend attractions based on historical user ratings.
+### Main Dataset Statistics
 
-### 4. Profile-Based Recommendations
-Generates attraction recommendations for new tourists using historical attraction ratings and visitor segments.
+| Metric | Value |
+|---|---:|
+| Total Transactions | 52,930 |
+| Unique Users | 33,530 |
+| Unique Attractions | 30 |
+| Rating Scale | 1–5 |
+| Visit Modes | 5 |
 
-## SQL Analysis
+### Visit Modes
 
-SQL Server was used to store the cleaned tourism dataset and perform business analysis queries, including:
+- Couples
+- Family
+- Friends
+- Solo
+- Business
 
-- Tourism transaction analysis
-- Visitor mode distribution
-- Attraction popularity
-- Average attraction ratings
-- Monthly and yearly trends
-- Visitor-origin geographical analysis
-- Data quality validation
+The final cleaned dataset contains 52,930 records and 22 columns.
 
-## Streamlit Application
+## 🛠️ Technologies Used
 
-The application contains five pages:
+| Category | Tools & Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Recommendation System | Cosine Similarity, Collaborative Filtering |
+| Database | Microsoft SQL Server |
+| SQL Analysis | SQL Queries |
+| Model Storage | Joblib |
+| Web Application | Streamlit |
+| Development Environment | VS Code, Jupyter Notebook |
+| Version Control | Git, GitHub, Git LFS |
+| Deployment | Streamlit Community Cloud |
 
-1. **Dashboard:** Tourism KPIs and visualizations.
-2. **Tourist Profile:** Personalized recommendations based on visitor details and travel preferences.
-3. **Rating Prediction:** Predicts attraction ratings.
-4. **Visit Mode Prediction:** Predicts visitor categories.
-5. **Attraction Recommendations:** Generates recommendations for existing users using historical ratings.
+## 📊 Project Workflow
 
-## Project Structure
+1. Data Collection and Understanding
+2. Exploratory Data Analysis (EDA)
+3. Data Cleaning and Preprocessing
+4. Feature Engineering
+5. Machine Learning Model Development
+6. Recommendation System Development
+7. SQL Business Analysis
+8. Streamlit Application Development
+9. GitHub Version Control
+10. Cloud Deployment
+
+## 🤖 Machine Learning Models
+
+### 1. Rating Prediction – Regression
+
+- Algorithm: Random Forest Regressor
+- Objective: Predict the expected attraction rating based on visitor and attraction-related features.
+- Evaluation Metrics: MAE, MSE, RMSE, and R² Score.
+
+### 2. Visit Mode Prediction – Classification
+
+- Algorithm: Random Forest Classifier
+- Objective: Predict the likely tourist visit mode, such as Couples, Family, Friends, Solo, or Business.
+- Evaluation Metrics: Accuracy, Precision, Recall, and F1-score.
+
+### 3. Attraction Recommendation System
+
+- Approach: Item-Based Collaborative Filtering
+- Technique: Cosine Similarity
+- Objective: Recommend attractions based on similarities in historical user rating patterns.
+
+### 4. Tourist Profile-Based Recommendations
+
+The application also provides profile-based recommendations using historical attraction ratings and visit frequencies.
+
+Recommendations consider visitor location, preferred visit mode, and travel preferences.
+
+## 🗄️ SQL Server Analysis
+
+Microsoft SQL Server was used to store and analyze the cleaned tourism transaction dataset.
+
+The SQL analysis includes:
+
+- Total transactions and unique users.
+- Average tourist ratings.
+- Most popular attractions.
+- Visit mode distribution.
+- Attraction type analysis.
+- Yearly and monthly tourism trends.
+- Visitor-origin geographical analysis.
+- Data quality and validation checks.
+
+**Note:** The geographical fields represent visitor-origin locations recorded in the User dataset, not necessarily the destinations of the attractions.
+
+## 📱 Streamlit Application Features
+
+The deployed application contains five interactive pages:
+
+### 1. Dashboard
+- Key performance indicators.
+- Visit mode distribution.
+- Rating distribution.
+- Top 10 attractions.
+- Visitor-origin region analysis.
+- Interactive filters.
+
+### 2. Tourist Profile
+- Enter visitor location and preferences.
+- Select preferred visit mode.
+- Select travel year and month.
+- Choose an attraction of interest.
+- View predicted visit mode.
+- Receive profile-based attraction recommendations.
+
+### 3. Rating Prediction
+- Enter attraction and visitor-related details.
+- Predict expected attraction ratings.
+
+### 4. Visit Mode Prediction
+- Enter visitor and attraction information.
+- Predict the likely visit mode.
+
+### 5. Attraction Recommendations
+- Generate personalized recommendations using historical user-attraction rating patterns.
+- Explore similar attractions.
+
+## 📁 Project Structure
 
 ```text
 Tourism-Experience-Analytics/
+│
+├── .streamlit/
+│   └── config.toml
+│
 ├── app.py
-├── requirements.txt
+│
 ├── data/
+│   └── processed/
+│       └── tourism_cleaned.csv
+│
 ├── models/
+│   ├── random_forest_regressor.pkl
+│   ├── random_forest_classifier.pkl
+│   ├── regression_preprocessor.pkl
+│   ├── classification_preprocessor.pkl
+│   ├── regression_city_frequency_map.pkl
+│   ├── classification_city_frequency_map.pkl
+│   ├── attraction_similarity.pkl
+│   └── user_attraction_matrix.pkl
+│
 ├── notebooks/
+│   └── Project analysis and model development notebooks
+│
 ├── sql/
-└── .streamlit/
+│   ├── 01_create_database.sql
+│   ├── 03_data_import_validation.sql
+│   ├── 04_analysis_queries.sql
+│   └── 05_sql_business_insights.md
+│
+├── requirements.txt
+└── README.md
 ```
 
-## How to Run the Project
+## ⚙️ Run the Project Locally
 
-1. Clone this repository.
-2. Create and activate a Python virtual environment.
-3. Install dependencies:
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Jyotisrj/Tourism-Experience-Analytics.git
+```
+
+### Step 2: Navigate to the Project Folder
+
+```bash
+cd Tourism-Experience-Analytics
+```
+
+### Step 3: Create a Virtual Environment (Optional)
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
+
+```powershell
+.venv\Scripts\activate
+```
+
+### Step 4: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Run the Streamlit application:
+### Step 5: Run the Streamlit Application
 
 ```bash
 streamlit run app.py
 ```
 
-## Project Limitations
+The application will open in your browser.
 
-- The regression and classification models have modest predictive performance.
-- The recommendation matrix is highly sparse.
-- Recommendations and predictions are estimates based on historical data.
-- Visitor-origin locations should not be interpreted as attraction destinations.
+**Note:** The repository uses Git LFS for large machine learning model files. Make sure Git LFS is installed before cloning the repository:
 
-## Author
+```bash
+git lfs install
+git lfs pull
+```
 
-Developed as a Tourism Experience Analytics project using Python, Machine Learning, SQL Server, and Streamlit.
+## 📈 Key Insights
+
+- Couples represent the largest visit-mode segment in the dataset.
+- The overall average attraction rating is approximately 4.16.
+- Approximately 79% of recorded ratings are 4 or 5.
+- Sacred Monkey Forest Sanctuary has the highest recorded visit frequency.
+- The recommendation matrix is sparse, so recommendations should be interpreted as estimates.
+
+## ⚠️ Model Limitations
+
+- The regression model has modest predictive performance.
+- Visit-mode classification performance is limited by overlapping visitor patterns.
+- The user-attraction rating matrix has approximately 4.5% density.
+- Predictions and recommendations are estimates based on historical data.
+- Visitor-origin geography should not be interpreted as attraction destination geography.
+
+## 👩‍💻 Author
+
+**Jyoti**
+
+M.Sc. Computer Science
+
+GitHub: [Jyotisrj](https://github.com/Jyotisrj)
+
+LinkedIn: [Jyoti](https://linkedin.com/in/jyotisaroj2071)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository and the live application!
+
+**Project:** Tourism Experience Analytics – Classification, Prediction, and Recommendation System.
