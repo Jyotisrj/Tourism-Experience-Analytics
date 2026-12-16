@@ -6,7 +6,7 @@
 Tourism Experience Analytics is a data analytics and machine learning project designed to analyze tourist behavior, predict visitor preferences, estimate attraction ratings, and recommend tourist attractions based on historical visitor data.
 
 The project combines Python, Machine Learning, SQL Server, and Streamlit to provide an interactive tourism analytics solution.
-
+ 
 ## Project Objectives
 
 - Analyze tourism transactions and visitor behavior.
