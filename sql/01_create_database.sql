@@ -1,0 +1,2 @@
+CREATE DATABASE Tourism_Experience_Analytics;
+GO
